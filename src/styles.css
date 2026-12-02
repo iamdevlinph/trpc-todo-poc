@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    @apply min-h-dvh bg-stone-100 text-stone-900 antialiased;
+  }
+
+  button {
+    @apply min-h-10 rounded-lg px-3 text-sm font-medium hover:bg-stone-100 disabled:opacity-50;
+  }
+
+  button:enabled {
+    @apply cursor-pointer;
+  }
+
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-emerald-700;
+  }
+}
+
+@layer components {
+  .field {
+    @apply min-h-10 rounded-lg border border-stone-300 bg-white px-3;
+  }
+
+  .primary {
+    @apply bg-emerald-800 text-white hover:bg-emerald-900;
+  }
+}
